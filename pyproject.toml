@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telegram-knowledge-assistant"
+version = "0.1.0"
+description = "Telegram assistant with retrieval over a local knowledge base"
+requires-python = ">=3.11"
+dependencies = ["aiogram>=3.13,<4"]
+
+[tool.setuptools.packages.find]
+include = ["assistant_bot*"]
